@@ -1,0 +1,26 @@
+{
+  "Michael": {
+    "HQ": 25,
+    "Armory": 25,
+    "Player Level": 69,
+    "Number of Landing Craft": 8
+  },
+  "Capt. Bizzy": {
+    "HQ": 11,
+    "Armory": 8,
+    "Player Level": 27,
+    "Number of Landing Craft": 5
+  },
+  "Lt. Randy": {
+    "HQ": 11,
+    "Armory": 9,
+    "Player Level": 29,
+    "Number of Landing Craft": 5
+  },
+  "Crenchlowe": {
+    "HQ": 12,
+    "Armory": 9,
+    "Player Level": 31,
+    "Number of Landing Craft": 6
+  }
+}
